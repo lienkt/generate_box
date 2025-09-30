@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generate Boxes - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen flex flex-col items-center p-8">
+    <main class="w-full max-w-3xl">
+      <h1 class="text-2xl font-bold text-center mb-6">Generate Boxes</h1>
+
+      <!-- Form -->
+      <form id="box-form" class="flex items-center justify-center gap-3 mb-6">
+        <label for="boxCount" class="font-medium">Number of boxes:</label>
+        <input
+          id="boxCount"
+          type="number"
+          min="0"
+          max="128"
+          class="border rounded px-2 py-1 w-24"
+        />
+        <button
+          type="submit"
+          class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+        >
+          Generate
+        </button>
+      </form>
+
+      <!-- Result -->
+      <section
+        id="result"
+        class="flex flex-wrap gap-4 justify-center"
+      ></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
